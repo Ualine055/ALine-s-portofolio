@@ -37,7 +37,7 @@ export default function ProfilePicture({ showTags = false, priority = false }: P
         {/* Same gold-to-orange background the picture had originally */}
         <div className="absolute inset-0 bg-gradient-to-br from-[#ffd700] to-[#ffa500] opacity-30"></div>
         <Image
-          src="/assets/img/profile.png"
+          src="/assets/img/profile-graduation.webp"
           alt="Aline Uwineza"
           fill
           priority={priority}

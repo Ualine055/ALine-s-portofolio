@@ -7,8 +7,8 @@ export default function Footer() {
           <div className="flex justify-center space-x-6 mb-8">
             {[
               { href: "mailto:ualine055@gmail.com", icon: "ri-mail-line", isRemix: true },
-              { href: "https://www.instagram.com/___kalisimbi", icon: "bxl-instagram" },
-              { href: "https://www.linkedin.com/in/uwineza-aline-3b194122a", icon: "bxl-linkedin" },
+              { href: "https://github.com/Ualine055", icon: "bxl-github" },
+              { href: "https://www.linkedin.com/in/aline-uwineza-3b194122a", icon: "bxl-linkedin" },
             ].map(({ href, icon, isRemix }) => (
               <a
                 key={icon}
