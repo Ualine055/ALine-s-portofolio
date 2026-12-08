@@ -7,11 +7,18 @@ export type TimelineItem = {
 
 export const experience: TimelineItem[] = [
   {
-    title: "IT Department Intern",
+    title: "Software Development Intern",
     place: "Igire Rwanda Organisation, Kigali",
     date: "Sep 2025 - Nov 2025",
     description:
       "Internship in the IT department of Igire Rwanda, a youth-focused organisation that empowers young women and vulnerable groups through digital skills, entrepreneurship and career development programs.",
+  },
+  {
+    title: "Cashier",
+    place: "Go Green Rwanda",
+    date: "Oct 2021 - Sep 2022",
+    description:
+      "Handled customer payments and cash transactions accurately, served customers and kept daily sales records.",
   },
 ];
 
