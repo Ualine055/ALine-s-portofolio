@@ -26,9 +26,9 @@ export const education: TimelineItem[] = [
   {
     title: "Bachelor of Business Information Technology",
     place: "University of Kigali, Kigali",
-    date: "May 2024 - Present",
+    date: "May 2024 - Nov 2026",
     description:
-      "Building responsive dashboards with real-time data integration and delivering IT solutions for SMEs, healthcare and sustainability projects.",
+      "Built responsive dashboards with real-time data integration and delivered IT solutions for SMEs, healthcare and sustainability projects.",
   },
   {
     title: "Advanced Frontend Development",
