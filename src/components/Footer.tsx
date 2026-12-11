@@ -8,7 +8,7 @@ export default function Footer() {
             {[
               { href: "mailto:ualine055@gmail.com", icon: "ri-mail-line", isRemix: true },
               { href: "https://github.com/Ualine055", icon: "bxl-github" },
-              { href: "https://www.linkedin.com/in/aline-uwineza-3b194122a", icon: "bxl-linkedin" },
+              { href: "https://www.linkedin.com/in/aline-uwineza", icon: "bxl-linkedin" },
             ].map(({ href, icon, isRemix }) => (
               <a
                 key={icon}

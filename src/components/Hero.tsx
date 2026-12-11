@@ -73,7 +73,7 @@ export default function Hero() {
 
         <div className="flex justify-center lg:justify-start space-x-6 mt-16">
           {[
-            { href: "https://www.linkedin.com/in/aline-uwineza-3b194122a", icon: "bxl-linkedin" },
+            { href: "https://www.linkedin.com/in/aline-uwineza", icon: "bxl-linkedin" },
             { href: "https://www.instagram.com/___kalisimbi", icon: "bxl-instagram" },
             { href: "mailto:ualine055@gmail.com", icon: "bx-envelope" },
             { href: "https://github.com/Ualine055", icon: "bxl-github" },
